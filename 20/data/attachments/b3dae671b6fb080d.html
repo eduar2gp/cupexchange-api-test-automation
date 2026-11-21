@@ -1,0 +1,30 @@
+<div>POST to https://spring-ecommerce-jzer.onrender.com/api/v1/transaction/admin/process</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;transactionId&quot;: 97363,
+    &quot;action&quot;: &quot;CONFIRM_DEPOSIT&quot;,
+    &quot;reason&quot;: &quot;Verified by automation&quot;
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJtYW5hZ2VyIiwiaWF0IjoxNzk1Mjc1OTcxLCJleHAiOjE3OTUyNzk1NzF9.P7EB7Mn_gqYfZMOW5clwUbByNFs4h3_dtk8tynDtj1vpx5v1wdQn8tbJv7dOk1b4ft3hGoPU8T0GaM4NRNnSQQ</div>
+            <div>Accept: */*</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://spring-ecommerce-jzer.onrender.com/api/v1/transaction/admin/process&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJtYW5hZ2VyIiwiaWF0IjoxNzk1Mjc1OTcxLCJleHAiOjE3OTUyNzk1NzF9.P7EB7Mn_gqYfZMOW5clwUbByNFs4h3_dtk8tynDtj1vpx5v1wdQn8tbJv7dOk1b4ft3hGoPU8T0GaM4NRNnSQQ&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;transactionId&quot;: 97363,
+    &quot;action&quot;: &quot;CONFIRM_DEPOSIT&quot;,
+    &quot;reason&quot;: &quot;Verified by automation&quot;
+}&#39;
+    </div>
+

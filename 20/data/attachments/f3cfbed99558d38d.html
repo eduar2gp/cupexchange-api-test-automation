@@ -1,0 +1,38 @@
+<div>POST to https://spring-ecommerce-jzer.onrender.com/api/v1/prediction-orders/create</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;appUserId&quot;: 401,
+    &quot;walletId&quot;: 726,
+    &quot;marketId&quot;: 4,
+    &quot;side&quot;: &quot;BUY&quot;,
+    &quot;outcomePosition&quot;: &quot;YES&quot;,
+    &quot;price&quot;: 0.5,
+    &quot;quantity&quot;: 100
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJvd2VuaTc4IiwiaWF0IjoxNzk1Mjc1OTU2LCJleHAiOjE3OTUyNzk1NTZ9.8SaPt848ZO7FDiuliVD6-lCxtRN1L7lDS7qGMn_MV0ppbR6pPZq7Pv9poyPEBjoDJDU5ASrV8F6Or1eWOWJFpQ</div>
+            <div>Accept: */*</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://spring-ecommerce-jzer.onrender.com/api/v1/prediction-orders/create&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJvd2VuaTc4IiwiaWF0IjoxNzk1Mjc1OTU2LCJleHAiOjE3OTUyNzk1NTZ9.8SaPt848ZO7FDiuliVD6-lCxtRN1L7lDS7qGMn_MV0ppbR6pPZq7Pv9poyPEBjoDJDU5ASrV8F6Or1eWOWJFpQ&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;appUserId&quot;: 401,
+    &quot;walletId&quot;: 726,
+    &quot;marketId&quot;: 4,
+    &quot;side&quot;: &quot;BUY&quot;,
+    &quot;outcomePosition&quot;: &quot;YES&quot;,
+    &quot;price&quot;: 0.5,
+    &quot;quantity&quot;: 100
+}&#39;
+    </div>
+
