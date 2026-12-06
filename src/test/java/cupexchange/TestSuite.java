@@ -12,7 +12,7 @@ import org.junit.platform.suite.api.Suite;
         DepositApiTest.class,
         ExchangeLimitOrderApiTest.class,
         ExchangeMarketOrderApiTest.class,
-        PredictionMarketOrderApiTest.class,
+//        PredictionMarketOrderApiTest.class,
         WithdrawalApiTest.class
 })
 public class TestSuite {

@@ -3,6 +3,8 @@ package model;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 import lombok.AllArgsConstructor;
+
+import java.math.BigDecimal;
 import java.util.List;
 
 @Data
@@ -24,9 +26,27 @@ public class LoginResponse {
     private Integer provinceId;
     private Integer municipalityId;
     private boolean enabled;
+    private BigDecimal latitude;
+    private BigDecimal longitude;
 
     public String getJwtToken() {
         return jwtToken;
+    }
+
+    public BigDecimal getLatitude() {
+        return latitude;
+    }
+
+    public void setLatitude(BigDecimal latitude) {
+        this.latitude = latitude;
+    }
+
+    public BigDecimal getLongitude() {
+        return longitude;
+    }
+
+    public void setLongitude(BigDecimal longitude) {
+        this.longitude = longitude;
     }
 
     public void setJwtToken(String jwtToken) {

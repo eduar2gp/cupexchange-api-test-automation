@@ -61,4 +61,54 @@ public class ExchangeLimitOrderApiTest extends BaseTest{
 
         System.out.println(response);
     }
+
+    @Test
+    @Order(3)
+    public void createCUPUSDLimitBuyExchangeOrder(){
+        ExchangeOrderRequest request = new ExchangeOrderRequest();
+        request.setSide("BUY");
+        request.setPairCode("CUPUSD");
+        request.setType("LIMIT");
+        request.setVolume(DepositConfiguration.getCupLimitOrderRandomVolume());
+        request.setPrice(DepositConfiguration.getCupLimitBuyPrice());
+        request.setUsername(UserVerificationTest.getUserName().toLowerCase());
+
+        String response = given()
+                .header("Authorization", "Bearer " + UserVerificationTest.getJwtToken())
+                .contentType(ContentType.JSON)
+                .body(request)
+                .when()
+                .post(Endpoints.CREATE_EXCHANGE_ORDER)
+                .then()
+                .statusCode(201)
+                .extract()
+                .asString();
+
+        System.out.println(response);
+    }
+
+    @Test
+    @Order(4)
+    public void createCUPUSDLimitSellExchangeOrder(){
+        ExchangeOrderRequest request = new ExchangeOrderRequest();
+        request.setSide("SELL");
+        request.setPairCode("CUPUSD");
+        request.setType("LIMIT");
+        request.setVolume(DepositConfiguration.getCupLimitOrderRandomVolume());
+        request.setPrice(DepositConfiguration.getCupLimitSellPrice());
+        request.setUsername(UserVerificationTest.getUserName().toLowerCase());
+
+        String response = given()
+                .header("Authorization", "Bearer " + UserVerificationTest.getJwtToken())
+                .contentType(ContentType.JSON)
+                .body(request)
+                .when()
+                .post(Endpoints.CREATE_EXCHANGE_ORDER)
+                .then()
+                .statusCode(201)
+                .extract()
+                .asString();
+
+        System.out.println(response);
+    }
 }

@@ -23,6 +23,7 @@ public class AccountResponse {
     private Integer paymentGatewayId;
     private boolean provider;
     private String accountType;
+    private Double withdrawalPercentageFee;
 
 
     public Long getId() {
@@ -119,5 +120,13 @@ public class AccountResponse {
 
     public void setAccountType(String accountType) {
         this.accountType = accountType;
+    }
+
+    public Double getWithdrawalPercentageFee() {
+        return withdrawalPercentageFee;
+    }
+
+    public void setWithdrawalPercentageFee(Double withdrawalPercentageFee) {
+        this.withdrawalPercentageFee = withdrawalPercentageFee;
     }
 }
